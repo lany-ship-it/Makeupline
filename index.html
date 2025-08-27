@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allso Makeup-line</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<body>
+
+    <div class="header">
+    <div class="container">
+     <div class="navbar">
+        <div class="logo">
+            <img src="images/logo.png" width="100px" height="80px" alt="navbar logo">
+        </div>
+        <nav>
+            <ul id ="MenuItems">
+                <li><a href="">Home</a></li>
+                <li><a href="">Produts</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Contact</a></li>
+                <li><a href="">Account</a></li>
+            </ul>
+        </nav>
+        <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+        <i class="fa fa-bars" aria-hidden="true" onclick="menutoggle()"></i>
+     </div>
+     <div class="row">
+        <div class="col-2">
+            <h1>Give Your Makeup <br>A New Style!</h1>
+            <p>Makeup that celebrates every shade, every mood, every you.<br>
+                Always You, Always Bold. Pure Color, Pure Confidence.</p>
+            <a href="" class="btn">Explore Now &#8594;</a>
+        </div>
+        <div class="col-2">
+            <img src="images/img-1-transparent.png" alt="home page image">
+        </div>
+     </div>
+    </div>
+    </div>
+
+    <!-- featured categories -->
+    <div class="categories">
+        <div class="small-container">
+            <div class="row">
+                <div class="col-3">
+                    <img src="images/category-1.jpg" alt="category image">
+                </div>
+                <div class="col-3">
+                    <img src="images/category-2.jpg" alt="category image">
+                </div>
+                <div class="col-3">
+                    <img src="images/category-3.jpg" height="90%" alt="category image">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- featured products -->
+    <div class="small-container">
+        <h2 class="title">Featured Products</h2>
+        <div class="row">
+            <div class="col-4">
+                <img src="images/product-1.jpg" alt="product image">
+                <h4>Lipstick</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p>$50.00</p>
+            </div>        
+            <div class="col-4">
+                <img src="images/product-2.jpg" alt="product image">
+                <h4>Foundation</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                </div>
+                <p>$50.00</p>
+            </div>        
+            <div class="col-4">
+                <img src="images/product-3.jpg" alt="product image">
+                <h4>Blush</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half-o"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p>$50.00</p>
+            </div>        
+            <div class="col-4">
+                <img src="images/product-4.jpg" alt="product image">
+                <h4>Blush</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p>$50.00</p>
+            </div>        
+        </div> 
+        <h2 class="title">Latest Products</h2> 
+        <div class="row">
+            <div class="col-4">
+                <img src="images/latest-1.jpg" alt="product image">
+                <h4>Lipstick</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p>$50.00</p>
+            </div>        
+            <div class="col-4">
+                <img src="images/latest-2.jpg" alt="product image">
+                <h4>Foundation</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                </div>
+                <p>$50.00</p>
+            </div>        
+            <div class="col-4">
+                <img src="images/latest-3.jpg" alt="product image">
+                <h4>Blush</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half-o"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p>$50.00</p>
+            </div>        
+            <div class="col-4">
+                <img src="images/latest-4.jpg" alt="product image">
+                <h4>Blush</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p>$50.00</p>
+            </div>        
+            <div class="col-4">
+                <img src="images/latest-4.jpg" alt="product image">
+                <h4>Blush</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p>$50.00</p>
+            </div>        
+            <div class="col-4">
+                <img src="images/latest-4.jpg" alt="product image">
+                <h4>Blush</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p>$50.00</p>
+            </div>        
+            <div class="col-4">
+                <img src="images/latest-4.jpg" alt="product image">
+                <h4>Blush</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p>$50.00</p>
+            </div>        
+            <div class="col-4">
+                <img src="images/latest-4.jpg" alt="product image">
+                <h4>Blush</h4>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <p>$50.00</p>
+            </div>        
+        </div>           
+    </div>  
+    <!--Offer-->
+    <div class="offer">
+        <div class="small-container">
+            <div class="row">
+                <div class="col-2">
+                    <img src="images/exclusive.png" class="offer-img" alt="offer image">
+                </div>
+                <div class="col-2">
+                    <p>Exclusively Available on Allso</p>
+                    <h1>SkinPerfect Foundation</h1>
+                    <small>The SkinPerfect Foundation features a 100% glamor.
+                         A flawless finish that feels like second skin
+                         with a weightless, breathable formula and 
+                         buildable coverage,available in different  
+                         inclusive shades.
+                    </small><br>
+                    <a href="" class="btn">Buy Now &#8594;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!--testimonials-->
+
+<div class="testimonial">
+    <div class="small-container">
+        <div class="row">
+            <div class="col-3">
+                <i class="fa fa-quote-left"></i>
+                <p>Allso makeup is the best makeup I have ever used.
+                   It makes me feel confident and beautiful. I love
+                   the variety of shades and products available.</p>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                </div>
+                <img src="images/user-1.jpg" alt="user image">
+                <h3>Mudoga Kavulani</h3>
+            </div>
+            <div class="col-3">
+                <i class="fa fa-quote-left"></i>
+                <p>Allso makeup is the best makeup I have ever used.
+                   It makes me feel confident and beautiful. I love
+                   the variety of shades and products available.</p>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                </div>
+                <img src="images/user-1.jpg" alt="user image">
+                <h3>Mudoga Kavulani</h3>
+            </div>
+            <div class="col-3">
+                <i class="fa fa-quote-left"></i>
+                <p>Allso makeup is the best makeup I have ever used.
+                   It makes me feel confident and beautiful. I love
+                   the variety of shades and products available.</p>
+                <div class="ratings">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                </div>
+                <img src="images/user-1.jpg" alt="user image">
+                <h3>Mudoga Kavulani</h3>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--brands-->
+<div class="brands">
+    <div class="small-container">
+        <div class="row">
+            <div class="col-5">
+                <img src="images/img-2.png" width="100px" height="80px" alt="brand logo">
+            </div>
+            <div class="col-5">
+                <img src="images/img-3.png" width="100px" height="80px" alt="brand logo">
+            </div>
+            <div class="col-5">
+                <img src="images/img-9.png" width="100px" height="80px" alt="brand logo">
+            </div>
+            <div class="col-5">
+                <img src="images/img-10.png" width="100px" height="80px" alt="brand logo">
+            </div>
+            <div class="col-5">
+                <img src="images/img-15.png" width="100px" height="80px" alt="brand logo">
+            </div>
+        </div>
+    </div>
+
+    <!--footer-->
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col-1">
+                   <h3> Contact Us</h3>
+                    <!--<p>Beauty is yours. Ready to own it?<br>
+                       Inclusive Shades for Every Skin Tone<br>
+                       High-Performance, Skin-Friendly Formulas.</p>-->
+                    <div class="footer__link--items">
+                        <a href="allsokenya" class="social__icons--link" target="_blank">
+                            <i class="fa fa-instagram"></i>
+                            <span>allsokenya</span>
+                        </a><br>
+                        <a href="+254792889820" class="social__icons--link" target="_blank">
+                            <i class="fa fa-phone"></i>
+                            <span>+254792889820</span>
+                        </a><br>
+                        <a href="+254792889820" class="social__icons--link" target="_blank">
+                            <i class="fa fa-phone"></i>
+                            <span>+254792889820</span>
+                        </a><br>
+                        <a href="+254792889820" class="social__icons--link" target="_blank">
+                            <i class="fa fa-map-marker"></i>
+                            <span>HH Tower, 8th Floor</span>
+                        </a><br>
+                    </div>
+                </div>
+                <div class="footer-col-2">
+                    <img src="images/logo.png" width="100px" alt="footer logo">
+                     <p>Our Purpose Is To Insiper Natural Flaws,<br>
+                        Boldnes and Pure Glamor Through Beauty</p>   
+            </div>
+                <!--<div class="footer-col-3">
+                    <h3>Follow us</h3>
+                     <ul>
+                        <li><a href="">Instagram</a></li>
+                        <li><a href="">Tiktok</a></li>
+                        <li><a href="">Return Policy</a></li>
+                        <li><a href="">Join Affiliate</a></li>
+                    </ul>    
+                </div>-->    
+            </div>
+            <hr>
+            <p class="copyrights">Copyrights 2025 - All Rights Reserved</p>
+        </div>            
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
